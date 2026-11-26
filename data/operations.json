@@ -1,0 +1,1498 @@
+[
+  {
+    "transactionDate": "2025-09-01",
+    "description": "Утренняя доставка глины",
+    "category": "materials",
+    "debit": 1840.5,
+    "credit": null,
+    "id": 1
+  },
+  {
+    "transactionDate": "2025-09-01",
+    "description": "Оплата занятия по ручной лепке",
+    "category": "workshops",
+    "debit": null,
+    "credit": 2450.0,
+    "id": 2
+  },
+  {
+    "transactionDate": "2025-09-02",
+    "description": "Печать открыток для заказов",
+    "category": "printing",
+    "debit": 328.75,
+    "credit": null,
+    "id": 3
+  },
+  {
+    "transactionDate": "2025-09-02",
+    "description": "Продажа пары чайных пиал",
+    "category": "sales",
+    "debit": null,
+    "credit": 1620.0,
+    "id": 4
+  },
+  {
+    "transactionDate": "2025-09-03",
+    "description": "Бумага для упаковки посуды",
+    "category": "packaging",
+    "debit": 420.8,
+    "credit": null,
+    "id": 5
+  },
+  {
+    "transactionDate": "2025-09-03",
+    "description": "Доставка заказа в книжный магазин",
+    "category": "delivery",
+    "debit": 295.0,
+    "credit": null,
+    "id": 6
+  },
+  {
+    "transactionDate": "2025-09-04",
+    "description": "Обжиг партии кружек",
+    "category": "kiln",
+    "debit": 3160.0,
+    "credit": null,
+    "id": 7
+  },
+  {
+    "transactionDate": "2025-09-05",
+    "description": "Оплата занятия на гончарном круге",
+    "category": "workshops",
+    "debit": null,
+    "credit": 3900.0,
+    "id": 8
+  },
+  {
+    "transactionDate": "2025-09-05",
+    "description": "Глазурь для пробных образцов",
+    "category": "materials",
+    "debit": 936.45,
+    "credit": null,
+    "id": 9
+  },
+  {
+    "transactionDate": "2025-09-06",
+    "description": "Продажа вазы на субботнем маркете",
+    "category": "sales",
+    "debit": null,
+    "credit": 2650.0,
+    "id": 10
+  },
+  {
+    "transactionDate": "2025-09-07",
+    "description": "Аренда полки в галерее",
+    "category": "rent",
+    "debit": 730.0,
+    "credit": null,
+    "id": 11
+  },
+  {
+    "transactionDate": "2025-09-08",
+    "description": "Утренняя доставка глины",
+    "category": "materials",
+    "debit": 1848.0,
+    "credit": null,
+    "id": 12
+  },
+  {
+    "transactionDate": "2025-09-08",
+    "description": "Оплата занятия по ручной лепке",
+    "category": "workshops",
+    "debit": null,
+    "credit": 2550.0,
+    "id": 13
+  },
+  {
+    "transactionDate": "2025-09-09",
+    "description": "Печать открыток для заказов",
+    "category": "printing",
+    "debit": 331.9,
+    "credit": null,
+    "id": 14
+  },
+  {
+    "transactionDate": "2025-09-09",
+    "description": "Продажа пары чайных пиал",
+    "category": "sales",
+    "debit": null,
+    "credit": 1645.0,
+    "id": 15
+  },
+  {
+    "transactionDate": "2025-09-10",
+    "description": "Бумага для упаковки посуды",
+    "category": "packaging",
+    "debit": 422.0,
+    "credit": null,
+    "id": 16
+  },
+  {
+    "transactionDate": "2025-09-10",
+    "description": "Доставка заказа в книжный магазин",
+    "category": "delivery",
+    "debit": 303.5,
+    "credit": null,
+    "id": 17
+  },
+  {
+    "transactionDate": "2025-09-11",
+    "description": "Обжиг партии кружек",
+    "category": "kiln",
+    "debit": 3330.0,
+    "credit": null,
+    "id": 18
+  },
+  {
+    "transactionDate": "2025-09-12",
+    "description": "Оплата занятия на гончарном круге",
+    "category": "workshops",
+    "debit": null,
+    "credit": 4050.0,
+    "id": 19
+  },
+  {
+    "transactionDate": "2025-09-12",
+    "description": "Глазурь для пробных образцов",
+    "category": "materials",
+    "debit": 939.35,
+    "credit": null,
+    "id": 20
+  },
+  {
+    "transactionDate": "2025-09-13",
+    "description": "Продажа вазы на субботнем маркете",
+    "category": "sales",
+    "debit": null,
+    "credit": 2725.0,
+    "id": 21
+  },
+  {
+    "transactionDate": "2025-09-14",
+    "description": "Аренда полки в галерее",
+    "category": "rent",
+    "debit": 730.0,
+    "credit": null,
+    "id": 22
+  },
+  {
+    "transactionDate": "2025-09-15",
+    "description": "Утренняя доставка глины",
+    "category": "materials",
+    "debit": 1855.5,
+    "credit": null,
+    "id": 23
+  },
+  {
+    "transactionDate": "2025-09-15",
+    "description": "Оплата занятия по ручной лепке",
+    "category": "workshops",
+    "debit": null,
+    "credit": 2650.0,
+    "id": 24
+  },
+  {
+    "transactionDate": "2025-09-16",
+    "description": "Печать открыток для заказов",
+    "category": "printing",
+    "debit": 335.05,
+    "credit": null,
+    "id": 25
+  },
+  {
+    "transactionDate": "2025-09-16",
+    "description": "Продажа пары чайных пиал",
+    "category": "sales",
+    "debit": null,
+    "credit": 1670.0,
+    "id": 26
+  },
+  {
+    "transactionDate": "2025-09-17",
+    "description": "Бумага для упаковки посуды",
+    "category": "packaging",
+    "debit": 423.2,
+    "credit": null,
+    "id": 27
+  },
+  {
+    "transactionDate": "2025-09-17",
+    "description": "Доставка заказа в книжный магазин",
+    "category": "delivery",
+    "debit": 312.0,
+    "credit": null,
+    "id": 28
+  },
+  {
+    "transactionDate": "2025-09-18",
+    "description": "Обжиг партии кружек",
+    "category": "kiln",
+    "debit": 3500.0,
+    "credit": null,
+    "id": 29
+  },
+  {
+    "transactionDate": "2025-09-19",
+    "description": "Оплата занятия на гончарном круге",
+    "category": "workshops",
+    "debit": null,
+    "credit": 4200.0,
+    "id": 30
+  },
+  {
+    "transactionDate": "2025-09-19",
+    "description": "Глазурь для пробных образцов",
+    "category": "materials",
+    "debit": 942.25,
+    "credit": null,
+    "id": 31
+  },
+  {
+    "transactionDate": "2025-09-20",
+    "description": "Продажа вазы на субботнем маркете",
+    "category": "sales",
+    "debit": null,
+    "credit": 2800.0,
+    "id": 32
+  },
+  {
+    "transactionDate": "2025-09-21",
+    "description": "Аренда полки в галерее",
+    "category": "rent",
+    "debit": 730.0,
+    "credit": null,
+    "id": 33
+  },
+  {
+    "transactionDate": "2025-09-22",
+    "description": "Утренняя доставка глины",
+    "category": "materials",
+    "debit": 1863.0,
+    "credit": null,
+    "id": 34
+  },
+  {
+    "transactionDate": "2025-09-22",
+    "description": "Оплата занятия по ручной лепке",
+    "category": "workshops",
+    "debit": null,
+    "credit": 2750.0,
+    "id": 35
+  },
+  {
+    "transactionDate": "2025-09-23",
+    "description": "Печать открыток для заказов",
+    "category": "printing",
+    "debit": 338.2,
+    "credit": null,
+    "id": 36
+  },
+  {
+    "transactionDate": "2025-09-23",
+    "description": "Продажа пары чайных пиал",
+    "category": "sales",
+    "debit": null,
+    "credit": 1695.0,
+    "id": 37
+  },
+  {
+    "transactionDate": "2025-09-24",
+    "description": "Бумага для упаковки посуды",
+    "category": "packaging",
+    "debit": 424.4,
+    "credit": null,
+    "id": 38
+  },
+  {
+    "transactionDate": "2025-09-24",
+    "description": "Доставка заказа в книжный магазин",
+    "category": "delivery",
+    "debit": 320.5,
+    "credit": null,
+    "id": 39
+  },
+  {
+    "transactionDate": "2025-09-25",
+    "description": "Обжиг партии кружек",
+    "category": "kiln",
+    "debit": 3670.0,
+    "credit": null,
+    "id": 40
+  },
+  {
+    "transactionDate": "2025-09-26",
+    "description": "Оплата занятия на гончарном круге",
+    "category": "workshops",
+    "debit": null,
+    "credit": 4350.0,
+    "id": 41
+  },
+  {
+    "transactionDate": "2025-09-26",
+    "description": "Глазурь для пробных образцов",
+    "category": "materials",
+    "debit": 945.15,
+    "credit": null,
+    "id": 42
+  },
+  {
+    "transactionDate": "2025-09-27",
+    "description": "Продажа вазы на субботнем маркете",
+    "category": "sales",
+    "debit": null,
+    "credit": 2875.0,
+    "id": 43
+  },
+  {
+    "transactionDate": "2025-09-28",
+    "description": "Аренда полки в галерее",
+    "category": "rent",
+    "debit": 730.0,
+    "credit": null,
+    "id": 44
+  },
+  {
+    "transactionDate": "2025-09-29",
+    "description": "Утренняя доставка глины",
+    "category": "materials",
+    "debit": 1870.5,
+    "credit": null,
+    "id": 45
+  },
+  {
+    "transactionDate": "2025-09-29",
+    "description": "Оплата занятия по ручной лепке",
+    "category": "workshops",
+    "debit": null,
+    "credit": 2850.0,
+    "id": 46
+  },
+  {
+    "transactionDate": "2025-09-30",
+    "description": "Печать открыток для заказов",
+    "category": "printing",
+    "debit": 341.35,
+    "credit": null,
+    "id": 47
+  },
+  {
+    "transactionDate": "2025-09-30",
+    "description": "Продажа пары чайных пиал",
+    "category": "sales",
+    "debit": null,
+    "credit": 1720.0,
+    "id": 48
+  },
+  {
+    "transactionDate": "2025-10-01",
+    "description": "Бумага для упаковки посуды",
+    "category": "packaging",
+    "debit": 425.6,
+    "credit": null,
+    "id": 49
+  },
+  {
+    "transactionDate": "2025-10-01",
+    "description": "Доставка заказа в книжный магазин",
+    "category": "delivery",
+    "debit": 329.0,
+    "credit": null,
+    "id": 50
+  },
+  {
+    "transactionDate": "2025-10-02",
+    "description": "Обжиг партии кружек",
+    "category": "kiln",
+    "debit": 3840.0,
+    "credit": null,
+    "id": 51
+  },
+  {
+    "transactionDate": "2025-10-03",
+    "description": "Оплата занятия на гончарном круге",
+    "category": "workshops",
+    "debit": null,
+    "credit": 4500.0,
+    "id": 52
+  },
+  {
+    "transactionDate": "2025-10-03",
+    "description": "Глазурь для пробных образцов",
+    "category": "materials",
+    "debit": 948.05,
+    "credit": null,
+    "id": 53
+  },
+  {
+    "transactionDate": "2025-10-04",
+    "description": "Продажа вазы на субботнем маркете",
+    "category": "sales",
+    "debit": null,
+    "credit": 2950.0,
+    "id": 54
+  },
+  {
+    "transactionDate": "2025-10-05",
+    "description": "Аренда полки в галерее",
+    "category": "rent",
+    "debit": 730.0,
+    "credit": null,
+    "id": 55
+  },
+  {
+    "transactionDate": "2025-10-06",
+    "description": "Утренняя доставка глины",
+    "category": "materials",
+    "debit": 1840.5,
+    "credit": null,
+    "id": 56
+  },
+  {
+    "transactionDate": "2025-10-06",
+    "description": "Оплата занятия по ручной лепке",
+    "category": "workshops",
+    "debit": null,
+    "credit": 2450.0,
+    "id": 57
+  },
+  {
+    "transactionDate": "2025-10-07",
+    "description": "Печать открыток для заказов",
+    "category": "printing",
+    "debit": 328.75,
+    "credit": null,
+    "id": 58
+  },
+  {
+    "transactionDate": "2025-10-07",
+    "description": "Продажа пары чайных пиал",
+    "category": "sales",
+    "debit": null,
+    "credit": 1620.0,
+    "id": 59
+  },
+  {
+    "transactionDate": "2025-10-08",
+    "description": "Бумага для упаковки посуды",
+    "category": "packaging",
+    "debit": 420.8,
+    "credit": null,
+    "id": 60
+  },
+  {
+    "transactionDate": "2025-10-08",
+    "description": "Доставка заказа в книжный магазин",
+    "category": "delivery",
+    "debit": 295.0,
+    "credit": null,
+    "id": 61
+  },
+  {
+    "transactionDate": "2025-10-09",
+    "description": "Обжиг партии кружек",
+    "category": "kiln",
+    "debit": 3160.0,
+    "credit": null,
+    "id": 62
+  },
+  {
+    "transactionDate": "2025-10-10",
+    "description": "Оплата занятия на гончарном круге",
+    "category": "workshops",
+    "debit": null,
+    "credit": 3900.0,
+    "id": 63
+  },
+  {
+    "transactionDate": "2025-10-10",
+    "description": "Глазурь для пробных образцов",
+    "category": "materials",
+    "debit": 936.45,
+    "credit": null,
+    "id": 64
+  },
+  {
+    "transactionDate": "2025-10-11",
+    "description": "Продажа вазы на субботнем маркете",
+    "category": "sales",
+    "debit": null,
+    "credit": 2650.0,
+    "id": 65
+  },
+  {
+    "transactionDate": "2025-10-12",
+    "description": "Аренда полки в галерее",
+    "category": "rent",
+    "debit": 730.0,
+    "credit": null,
+    "id": 66
+  },
+  {
+    "transactionDate": "2025-10-13",
+    "description": "Утренняя доставка глины",
+    "category": "materials",
+    "debit": 1848.0,
+    "credit": null,
+    "id": 67
+  },
+  {
+    "transactionDate": "2025-10-13",
+    "description": "Оплата занятия по ручной лепке",
+    "category": "workshops",
+    "debit": null,
+    "credit": 2550.0,
+    "id": 68
+  },
+  {
+    "transactionDate": "2025-10-14",
+    "description": "Печать открыток для заказов",
+    "category": "printing",
+    "debit": 331.9,
+    "credit": null,
+    "id": 69
+  },
+  {
+    "transactionDate": "2025-10-14",
+    "description": "Продажа пары чайных пиал",
+    "category": "sales",
+    "debit": null,
+    "credit": 1645.0,
+    "id": 70
+  },
+  {
+    "transactionDate": "2025-10-15",
+    "description": "Бумага для упаковки посуды",
+    "category": "packaging",
+    "debit": 422.0,
+    "credit": null,
+    "id": 71
+  },
+  {
+    "transactionDate": "2025-10-15",
+    "description": "Доставка заказа в книжный магазин",
+    "category": "delivery",
+    "debit": 303.5,
+    "credit": null,
+    "id": 72
+  },
+  {
+    "transactionDate": "2025-10-16",
+    "description": "Обжиг партии кружек",
+    "category": "kiln",
+    "debit": 3330.0,
+    "credit": null,
+    "id": 73
+  },
+  {
+    "transactionDate": "2025-10-17",
+    "description": "Оплата занятия на гончарном круге",
+    "category": "workshops",
+    "debit": null,
+    "credit": 4050.0,
+    "id": 74
+  },
+  {
+    "transactionDate": "2025-10-17",
+    "description": "Глазурь для пробных образцов",
+    "category": "materials",
+    "debit": 939.35,
+    "credit": null,
+    "id": 75
+  },
+  {
+    "transactionDate": "2025-10-18",
+    "description": "Продажа вазы на субботнем маркете",
+    "category": "sales",
+    "debit": null,
+    "credit": 2725.0,
+    "id": 76
+  },
+  {
+    "transactionDate": "2025-10-19",
+    "description": "Аренда полки в галерее",
+    "category": "rent",
+    "debit": 730.0,
+    "credit": null,
+    "id": 77
+  },
+  {
+    "transactionDate": "2025-10-20",
+    "description": "Утренняя доставка глины",
+    "category": "materials",
+    "debit": 1855.5,
+    "credit": null,
+    "id": 78
+  },
+  {
+    "transactionDate": "2025-10-20",
+    "description": "Оплата занятия по ручной лепке",
+    "category": "workshops",
+    "debit": null,
+    "credit": 2650.0,
+    "id": 79
+  },
+  {
+    "transactionDate": "2025-10-21",
+    "description": "Печать открыток для заказов",
+    "category": "printing",
+    "debit": 335.05,
+    "credit": null,
+    "id": 80
+  },
+  {
+    "transactionDate": "2025-10-21",
+    "description": "Продажа пары чайных пиал",
+    "category": "sales",
+    "debit": null,
+    "credit": 1670.0,
+    "id": 81
+  },
+  {
+    "transactionDate": "2025-10-22",
+    "description": "Бумага для упаковки посуды",
+    "category": "packaging",
+    "debit": 423.2,
+    "credit": null,
+    "id": 82
+  },
+  {
+    "transactionDate": "2025-10-22",
+    "description": "Доставка заказа в книжный магазин",
+    "category": "delivery",
+    "debit": 312.0,
+    "credit": null,
+    "id": 83
+  },
+  {
+    "transactionDate": "2025-10-23",
+    "description": "Обжиг партии кружек",
+    "category": "kiln",
+    "debit": 3500.0,
+    "credit": null,
+    "id": 84
+  },
+  {
+    "transactionDate": "2025-10-24",
+    "description": "Оплата занятия на гончарном круге",
+    "category": "workshops",
+    "debit": null,
+    "credit": 4200.0,
+    "id": 85
+  },
+  {
+    "transactionDate": "2025-10-24",
+    "description": "Глазурь для пробных образцов",
+    "category": "materials",
+    "debit": 942.25,
+    "credit": null,
+    "id": 86
+  },
+  {
+    "transactionDate": "2025-10-25",
+    "description": "Продажа вазы на субботнем маркете",
+    "category": "sales",
+    "debit": null,
+    "credit": 2800.0,
+    "id": 87
+  },
+  {
+    "transactionDate": "2025-10-26",
+    "description": "Аренда полки в галерее",
+    "category": "rent",
+    "debit": 730.0,
+    "credit": null,
+    "id": 88
+  },
+  {
+    "transactionDate": "2025-10-27",
+    "description": "Утренняя доставка глины",
+    "category": "materials",
+    "debit": 1863.0,
+    "credit": null,
+    "id": 89
+  },
+  {
+    "transactionDate": "2025-10-27",
+    "description": "Оплата занятия по ручной лепке",
+    "category": "workshops",
+    "debit": null,
+    "credit": 2750.0,
+    "id": 90
+  },
+  {
+    "transactionDate": "2025-10-28",
+    "description": "Печать открыток для заказов",
+    "category": "printing",
+    "debit": 338.2,
+    "credit": null,
+    "id": 91
+  },
+  {
+    "transactionDate": "2025-10-28",
+    "description": "Продажа пары чайных пиал",
+    "category": "sales",
+    "debit": null,
+    "credit": 1695.0,
+    "id": 92
+  },
+  {
+    "transactionDate": "2025-10-29",
+    "description": "Бумага для упаковки посуды",
+    "category": "packaging",
+    "debit": 424.4,
+    "credit": null,
+    "id": 93
+  },
+  {
+    "transactionDate": "2025-10-29",
+    "description": "Доставка заказа в книжный магазин",
+    "category": "delivery",
+    "debit": 320.5,
+    "credit": null,
+    "id": 94
+  },
+  {
+    "transactionDate": "2025-10-30",
+    "description": "Обжиг партии кружек",
+    "category": "kiln",
+    "debit": 3670.0,
+    "credit": null,
+    "id": 95
+  },
+  {
+    "transactionDate": "2025-10-31",
+    "description": "Оплата занятия на гончарном круге",
+    "category": "workshops",
+    "debit": null,
+    "credit": 4350.0,
+    "id": 96
+  },
+  {
+    "transactionDate": "2025-10-31",
+    "description": "Глазурь для пробных образцов",
+    "category": "materials",
+    "debit": 945.15,
+    "credit": null,
+    "id": 97
+  },
+  {
+    "transactionDate": "2025-11-01",
+    "description": "Продажа вазы на субботнем маркете",
+    "category": "sales",
+    "debit": null,
+    "credit": 2875.0,
+    "id": 98
+  },
+  {
+    "transactionDate": "2025-11-02",
+    "description": "Аренда полки в галерее",
+    "category": "rent",
+    "debit": 730.0,
+    "credit": null,
+    "id": 99
+  },
+  {
+    "transactionDate": "2025-11-03",
+    "description": "Утренняя доставка глины",
+    "category": "materials",
+    "debit": 1870.5,
+    "credit": null,
+    "id": 100
+  },
+  {
+    "transactionDate": "2025-11-03",
+    "description": "Оплата занятия по ручной лепке",
+    "category": "workshops",
+    "debit": null,
+    "credit": 2850.0,
+    "id": 101
+  },
+  {
+    "transactionDate": "2025-11-04",
+    "description": "Печать открыток для заказов",
+    "category": "printing",
+    "debit": 341.35,
+    "credit": null,
+    "id": 102
+  },
+  {
+    "transactionDate": "2025-11-04",
+    "description": "Продажа пары чайных пиал",
+    "category": "sales",
+    "debit": null,
+    "credit": 1720.0,
+    "id": 103
+  },
+  {
+    "transactionDate": "2025-11-05",
+    "description": "Бумага для упаковки посуды",
+    "category": "packaging",
+    "debit": 425.6,
+    "credit": null,
+    "id": 104
+  },
+  {
+    "transactionDate": "2025-11-05",
+    "description": "Доставка заказа в книжный магазин",
+    "category": "delivery",
+    "debit": 329.0,
+    "credit": null,
+    "id": 105
+  },
+  {
+    "transactionDate": "2025-11-06",
+    "description": "Обжиг партии кружек",
+    "category": "kiln",
+    "debit": 3840.0,
+    "credit": null,
+    "id": 106
+  },
+  {
+    "transactionDate": "2025-11-07",
+    "description": "Оплата занятия на гончарном круге",
+    "category": "workshops",
+    "debit": null,
+    "credit": 4500.0,
+    "id": 107
+  },
+  {
+    "transactionDate": "2025-11-07",
+    "description": "Глазурь для пробных образцов",
+    "category": "materials",
+    "debit": 948.05,
+    "credit": null,
+    "id": 108
+  },
+  {
+    "transactionDate": "2025-11-08",
+    "description": "Продажа вазы на субботнем маркете",
+    "category": "sales",
+    "debit": null,
+    "credit": 2950.0,
+    "id": 109
+  },
+  {
+    "transactionDate": "2025-11-09",
+    "description": "Аренда полки в галерее",
+    "category": "rent",
+    "debit": 730.0,
+    "credit": null,
+    "id": 110
+  },
+  {
+    "transactionDate": "2025-11-10",
+    "description": "Утренняя доставка глины",
+    "category": "materials",
+    "debit": 1840.5,
+    "credit": null,
+    "id": 111
+  },
+  {
+    "transactionDate": "2025-11-10",
+    "description": "Оплата занятия по ручной лепке",
+    "category": "workshops",
+    "debit": null,
+    "credit": 2450.0,
+    "id": 112
+  },
+  {
+    "transactionDate": "2025-11-11",
+    "description": "Печать открыток для заказов",
+    "category": "printing",
+    "debit": 328.75,
+    "credit": null,
+    "id": 113
+  },
+  {
+    "transactionDate": "2025-11-11",
+    "description": "Продажа пары чайных пиал",
+    "category": "sales",
+    "debit": null,
+    "credit": 1620.0,
+    "id": 114
+  },
+  {
+    "transactionDate": "2025-11-12",
+    "description": "Бумага для упаковки посуды",
+    "category": "packaging",
+    "debit": 420.8,
+    "credit": null,
+    "id": 115
+  },
+  {
+    "transactionDate": "2025-11-12",
+    "description": "Доставка заказа в книжный магазин",
+    "category": "delivery",
+    "debit": 295.0,
+    "credit": null,
+    "id": 116
+  },
+  {
+    "transactionDate": "2025-11-13",
+    "description": "Обжиг партии кружек",
+    "category": "kiln",
+    "debit": 3160.0,
+    "credit": null,
+    "id": 117
+  },
+  {
+    "transactionDate": "2025-11-14",
+    "description": "Оплата занятия на гончарном круге",
+    "category": "workshops",
+    "debit": null,
+    "credit": 3900.0,
+    "id": 118
+  },
+  {
+    "transactionDate": "2025-11-14",
+    "description": "Глазурь для пробных образцов",
+    "category": "materials",
+    "debit": 936.45,
+    "credit": null,
+    "id": 119
+  },
+  {
+    "transactionDate": "2025-11-15",
+    "description": "Продажа вазы на субботнем маркете",
+    "category": "sales",
+    "debit": null,
+    "credit": 2650.0,
+    "id": 120
+  },
+  {
+    "transactionDate": "2025-11-16",
+    "description": "Аренда полки в галерее",
+    "category": "rent",
+    "debit": 730.0,
+    "credit": null,
+    "id": 121
+  },
+  {
+    "transactionDate": "2025-11-17",
+    "description": "Утренняя доставка глины",
+    "category": "materials",
+    "debit": 1848.0,
+    "credit": null,
+    "id": 122
+  },
+  {
+    "transactionDate": "2025-11-17",
+    "description": "Оплата занятия по ручной лепке",
+    "category": "workshops",
+    "debit": null,
+    "credit": 2550.0,
+    "id": 123
+  },
+  {
+    "transactionDate": "2025-11-18",
+    "description": "Печать открыток для заказов",
+    "category": "printing",
+    "debit": 331.9,
+    "credit": null,
+    "id": 124
+  },
+  {
+    "transactionDate": "2025-11-18",
+    "description": "Продажа пары чайных пиал",
+    "category": "sales",
+    "debit": null,
+    "credit": 1645.0,
+    "id": 125
+  },
+  {
+    "transactionDate": "2025-11-19",
+    "description": "Бумага для упаковки посуды",
+    "category": "packaging",
+    "debit": 422.0,
+    "credit": null,
+    "id": 126
+  },
+  {
+    "transactionDate": "2025-11-19",
+    "description": "Доставка заказа в книжный магазин",
+    "category": "delivery",
+    "debit": 303.5,
+    "credit": null,
+    "id": 127
+  },
+  {
+    "transactionDate": "2025-11-20",
+    "description": "Обжиг партии кружек",
+    "category": "kiln",
+    "debit": 3330.0,
+    "credit": null,
+    "id": 128
+  },
+  {
+    "transactionDate": "2025-11-21",
+    "description": "Оплата занятия на гончарном круге",
+    "category": "workshops",
+    "debit": null,
+    "credit": 4050.0,
+    "id": 129
+  },
+  {
+    "transactionDate": "2025-11-21",
+    "description": "Глазурь для пробных образцов",
+    "category": "materials",
+    "debit": 939.35,
+    "credit": null,
+    "id": 130
+  },
+  {
+    "transactionDate": "2025-11-22",
+    "description": "Продажа вазы на субботнем маркете",
+    "category": "sales",
+    "debit": null,
+    "credit": 2725.0,
+    "id": 131
+  },
+  {
+    "transactionDate": "2025-11-23",
+    "description": "Аренда полки в галерее",
+    "category": "rent",
+    "debit": 730.0,
+    "credit": null,
+    "id": 132
+  },
+  {
+    "transactionDate": "2025-11-24",
+    "description": "Утренняя доставка глины",
+    "category": "materials",
+    "debit": 1855.5,
+    "credit": null,
+    "id": 133
+  },
+  {
+    "transactionDate": "2025-11-24",
+    "description": "Оплата занятия по ручной лепке",
+    "category": "workshops",
+    "debit": null,
+    "credit": 2650.0,
+    "id": 134
+  },
+  {
+    "transactionDate": "2025-11-25",
+    "description": "Печать открыток для заказов",
+    "category": "printing",
+    "debit": 335.05,
+    "credit": null,
+    "id": 135
+  },
+  {
+    "transactionDate": "2025-11-25",
+    "description": "Продажа пары чайных пиал",
+    "category": "sales",
+    "debit": null,
+    "credit": 1670.0,
+    "id": 136
+  },
+  {
+    "transactionDate": "2025-11-26",
+    "description": "Бумага для упаковки посуды",
+    "category": "packaging",
+    "debit": 423.2,
+    "credit": null,
+    "id": 137
+  },
+  {
+    "transactionDate": "2025-11-26",
+    "description": "Доставка заказа в книжный магазин",
+    "category": "delivery",
+    "debit": 312.0,
+    "credit": null,
+    "id": 138
+  },
+  {
+    "transactionDate": "2025-11-27",
+    "description": "Обжиг партии кружек",
+    "category": "kiln",
+    "debit": 3500.0,
+    "credit": null,
+    "id": 139
+  },
+  {
+    "transactionDate": "2025-11-28",
+    "description": "Оплата занятия на гончарном круге",
+    "category": "workshops",
+    "debit": null,
+    "credit": 4200.0,
+    "id": 140
+  },
+  {
+    "transactionDate": "2025-11-28",
+    "description": "Глазурь для пробных образцов",
+    "category": "materials",
+    "debit": 942.25,
+    "credit": null,
+    "id": 141
+  },
+  {
+    "transactionDate": "2025-11-29",
+    "description": "Продажа вазы на субботнем маркете",
+    "category": "sales",
+    "debit": null,
+    "credit": 2800.0,
+    "id": 142
+  },
+  {
+    "transactionDate": "2025-11-30",
+    "description": "Аренда полки в галерее",
+    "category": "rent",
+    "debit": 730.0,
+    "credit": null,
+    "id": 143
+  },
+  {
+    "transactionDate": "2025-12-01",
+    "description": "Утренняя доставка глины",
+    "category": "materials",
+    "debit": 1863.0,
+    "credit": null,
+    "id": 144
+  },
+  {
+    "transactionDate": "2025-12-01",
+    "description": "Оплата занятия по ручной лепке",
+    "category": "workshops",
+    "debit": null,
+    "credit": 2750.0,
+    "id": 145
+  },
+  {
+    "transactionDate": "2025-12-02",
+    "description": "Печать открыток для заказов",
+    "category": "printing",
+    "debit": 338.2,
+    "credit": null,
+    "id": 146
+  },
+  {
+    "transactionDate": "2025-12-02",
+    "description": "Продажа пары чайных пиал",
+    "category": "sales",
+    "debit": null,
+    "credit": 1695.0,
+    "id": 147
+  },
+  {
+    "transactionDate": "2025-12-03",
+    "description": "Бумага для упаковки посуды",
+    "category": "packaging",
+    "debit": 424.4,
+    "credit": null,
+    "id": 148
+  },
+  {
+    "transactionDate": "2025-12-03",
+    "description": "Доставка заказа в книжный магазин",
+    "category": "delivery",
+    "debit": 320.5,
+    "credit": null,
+    "id": 149
+  },
+  {
+    "transactionDate": "2025-12-04",
+    "description": "Обжиг партии кружек",
+    "category": "kiln",
+    "debit": 3670.0,
+    "credit": null,
+    "id": 150
+  },
+  {
+    "transactionDate": "2025-12-05",
+    "description": "Оплата занятия на гончарном круге",
+    "category": "workshops",
+    "debit": null,
+    "credit": 4350.0,
+    "id": 151
+  },
+  {
+    "transactionDate": "2025-12-05",
+    "description": "Глазурь для пробных образцов",
+    "category": "materials",
+    "debit": 945.15,
+    "credit": null,
+    "id": 152
+  },
+  {
+    "transactionDate": "2025-12-06",
+    "description": "Продажа вазы на субботнем маркете",
+    "category": "sales",
+    "debit": null,
+    "credit": 2875.0,
+    "id": 153
+  },
+  {
+    "transactionDate": "2025-12-07",
+    "description": "Аренда полки в галерее",
+    "category": "rent",
+    "debit": 730.0,
+    "credit": null,
+    "id": 154
+  },
+  {
+    "transactionDate": "2025-12-08",
+    "description": "Утренняя доставка глины",
+    "category": "materials",
+    "debit": 1870.5,
+    "credit": null,
+    "id": 155
+  },
+  {
+    "transactionDate": "2025-12-08",
+    "description": "Оплата занятия по ручной лепке",
+    "category": "workshops",
+    "debit": null,
+    "credit": 2850.0,
+    "id": 156
+  },
+  {
+    "transactionDate": "2025-12-09",
+    "description": "Печать открыток для заказов",
+    "category": "printing",
+    "debit": 341.35,
+    "credit": null,
+    "id": 157
+  },
+  {
+    "transactionDate": "2025-12-09",
+    "description": "Продажа пары чайных пиал",
+    "category": "sales",
+    "debit": null,
+    "credit": 1720.0,
+    "id": 158
+  },
+  {
+    "transactionDate": "2025-12-10",
+    "description": "Бумага для упаковки посуды",
+    "category": "packaging",
+    "debit": 425.6,
+    "credit": null,
+    "id": 159
+  },
+  {
+    "transactionDate": "2025-12-10",
+    "description": "Доставка заказа в книжный магазин",
+    "category": "delivery",
+    "debit": 329.0,
+    "credit": null,
+    "id": 160
+  },
+  {
+    "transactionDate": "2025-12-11",
+    "description": "Обжиг партии кружек",
+    "category": "kiln",
+    "debit": 3840.0,
+    "credit": null,
+    "id": 161
+  },
+  {
+    "transactionDate": "2025-12-12",
+    "description": "Оплата занятия на гончарном круге",
+    "category": "workshops",
+    "debit": null,
+    "credit": 4500.0,
+    "id": 162
+  },
+  {
+    "transactionDate": "2025-12-12",
+    "description": "Глазурь для пробных образцов",
+    "category": "materials",
+    "debit": 948.05,
+    "credit": null,
+    "id": 163
+  },
+  {
+    "transactionDate": "2025-12-13",
+    "description": "Продажа вазы на субботнем маркете",
+    "category": "sales",
+    "debit": null,
+    "credit": 2950.0,
+    "id": 164
+  },
+  {
+    "transactionDate": "2025-12-14",
+    "description": "Аренда полки в галерее",
+    "category": "rent",
+    "debit": 730.0,
+    "credit": null,
+    "id": 165
+  },
+  {
+    "transactionDate": "2025-12-15",
+    "description": "Утренняя доставка глины",
+    "category": "materials",
+    "debit": 1840.5,
+    "credit": null,
+    "id": 166
+  },
+  {
+    "transactionDate": "2025-12-15",
+    "description": "Оплата занятия по ручной лепке",
+    "category": "workshops",
+    "debit": null,
+    "credit": 2450.0,
+    "id": 167
+  },
+  {
+    "transactionDate": "2025-12-16",
+    "description": "Печать открыток для заказов",
+    "category": "printing",
+    "debit": 328.75,
+    "credit": null,
+    "id": 168
+  },
+  {
+    "transactionDate": "2025-12-16",
+    "description": "Продажа пары чайных пиал",
+    "category": "sales",
+    "debit": null,
+    "credit": 1620.0,
+    "id": 169
+  },
+  {
+    "transactionDate": "2025-12-17",
+    "description": "Бумага для упаковки посуды",
+    "category": "packaging",
+    "debit": 420.8,
+    "credit": null,
+    "id": 170
+  },
+  {
+    "transactionDate": "2025-12-17",
+    "description": "Доставка заказа в книжный магазин",
+    "category": "delivery",
+    "debit": 295.0,
+    "credit": null,
+    "id": 171
+  },
+  {
+    "transactionDate": "2025-12-18",
+    "description": "Обжиг партии кружек",
+    "category": "kiln",
+    "debit": 3160.0,
+    "credit": null,
+    "id": 172
+  },
+  {
+    "transactionDate": "2025-12-19",
+    "description": "Оплата занятия на гончарном круге",
+    "category": "workshops",
+    "debit": null,
+    "credit": 3900.0,
+    "id": 173
+  },
+  {
+    "transactionDate": "2025-12-19",
+    "description": "Глазурь для пробных образцов",
+    "category": "materials",
+    "debit": 936.45,
+    "credit": null,
+    "id": 174
+  },
+  {
+    "transactionDate": "2025-12-20",
+    "description": "Продажа вазы на субботнем маркете",
+    "category": "sales",
+    "debit": null,
+    "credit": 2650.0,
+    "id": 175
+  },
+  {
+    "transactionDate": "2025-12-21",
+    "description": "Аренда полки в галерее",
+    "category": "rent",
+    "debit": 730.0,
+    "credit": null,
+    "id": 176
+  },
+  {
+    "transactionDate": "2025-12-22",
+    "description": "Утренняя доставка глины",
+    "category": "materials",
+    "debit": 1848.0,
+    "credit": null,
+    "id": 177
+  },
+  {
+    "transactionDate": "2025-12-22",
+    "description": "Оплата занятия по ручной лепке",
+    "category": "workshops",
+    "debit": null,
+    "credit": 2550.0,
+    "id": 178
+  },
+  {
+    "transactionDate": "2025-12-23",
+    "description": "Печать открыток для заказов",
+    "category": "printing",
+    "debit": 331.9,
+    "credit": null,
+    "id": 179
+  },
+  {
+    "transactionDate": "2025-12-23",
+    "description": "Продажа пары чайных пиал",
+    "category": "sales",
+    "debit": null,
+    "credit": 1645.0,
+    "id": 180
+  },
+  {
+    "transactionDate": "2025-12-24",
+    "description": "Бумага для упаковки посуды",
+    "category": "packaging",
+    "debit": 422.0,
+    "credit": null,
+    "id": 181
+  },
+  {
+    "transactionDate": "2025-12-24",
+    "description": "Доставка заказа в книжный магазин",
+    "category": "delivery",
+    "debit": 303.5,
+    "credit": null,
+    "id": 182
+  },
+  {
+    "transactionDate": "2025-12-25",
+    "description": "Обжиг партии кружек",
+    "category": "kiln",
+    "debit": 3330.0,
+    "credit": null,
+    "id": 183
+  },
+  {
+    "transactionDate": "2025-12-26",
+    "description": "Оплата занятия на гончарном круге",
+    "category": "workshops",
+    "debit": null,
+    "credit": 4050.0,
+    "id": 184
+  },
+  {
+    "transactionDate": "2025-12-26",
+    "description": "Глазурь для пробных образцов",
+    "category": "materials",
+    "debit": 939.35,
+    "credit": null,
+    "id": 185
+  },
+  {
+    "transactionDate": "2025-12-27",
+    "description": "Продажа вазы на субботнем маркете",
+    "category": "sales",
+    "debit": null,
+    "credit": 2725.0,
+    "id": 186
+  },
+  {
+    "transactionDate": "2025-12-28",
+    "description": "Аренда полки в галерее",
+    "category": "rent",
+    "debit": 730.0,
+    "credit": null,
+    "id": 187
+  }
+]
