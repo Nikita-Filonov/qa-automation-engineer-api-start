@@ -58,7 +58,7 @@ python -m uvicorn main:app
 }
 ```
 
-Для примеров из курса укажите базовый адрес `http://localhost:8000`. Учебный путь `/fakebank/accounts` поддерживает те же GET и POST и обращается к тому же списку. [Открыть адрес из уроков](http://localhost:8000/fakebank/accounts).
+В `OperationsClient` из курса укажите базовый адрес `http://localhost:8000` и путь `/api/v1/operations` для GET и POST.
 
 ## Как сбросить данные
 

@@ -4,10 +4,10 @@ from concurrent.futures import ThreadPoolExecutor
 import pytest
 from fastapi.testclient import TestClient
 
-from main import DATA_FILE, create_app
+from config import Settings
+from main import create_app
 
 OPERATIONS = "/api/v1/operations"
-COURSE_OPERATIONS = "/fakebank/accounts"
 
 
 def test_get_operations(client: TestClient) -> None:
@@ -16,7 +16,7 @@ def test_get_operations(client: TestClient) -> None:
 
     assert response.status_code == 200
     assert isinstance(operations, list) and operations
-    assert operations == json.loads(DATA_FILE.read_bytes())
+    assert operations == json.loads(Settings().operations_file.read_bytes())
     assert len({operation["id"] for operation in operations}) == len(operations)
     for operation in operations:
         assert set(operation) == {
@@ -34,32 +34,23 @@ def test_get_operations(client: TestClient) -> None:
             assert operation[field] is None or type(operation[field]) in (int, float)
 
 
-@pytest.mark.parametrize(
-    "write_path,read_path",
-    [
-        (OPERATIONS, COURSE_OPERATIONS),
-        (COURSE_OPERATIONS, OPERATIONS),
-    ],
-)
 @pytest.mark.parametrize("debit,credit", [(59.999, None), (None, 123.4567)])
 def test_create_operation(
     client: TestClient,
     operation_data: dict[str, object],
-    write_path: str,
-    read_path: str,
     debit: float | None,
     credit: float | None,
 ) -> None:
-    initial = client.get(read_path).json()
+    initial = client.get(OPERATIONS).json()
     payload = {**operation_data, "debit": debit, "credit": credit}
-    response = client.post(write_path, json={**payload, "id": initial[0]["id"]})
+    response = client.post(OPERATIONS, json={**payload, "id": initial[0]["id"]})
 
     assert response.status_code == 201
     created = response.json()
     assert type(created["id"]) is int
     assert created["id"] not in {operation["id"] for operation in initial}
     assert created == {**payload, "id": created["id"]}
-    assert client.get(read_path).json() == [*initial, created]
+    assert client.get(OPERATIONS).json() == [*initial, created]
 
 
 def test_concurrent_creates(
@@ -110,11 +101,12 @@ def test_instances_are_isolated(
 
 
 def test_restart_restores_seed(operation_data: dict[str, object]) -> None:
-    seed = DATA_FILE.read_bytes()
+    data_file = Settings().operations_file
+    seed = data_file.read_bytes()
     app = create_app()
     with TestClient(app) as client:
         assert client.post(OPERATIONS, json=operation_data).status_code == 201
 
     with TestClient(app) as restarted:
         assert restarted.get(OPERATIONS).json() == json.loads(seed)
-        assert DATA_FILE.read_bytes() == seed
+        assert data_file.read_bytes() == seed
