@@ -62,7 +62,7 @@ python -m uvicorn main:app
 
 ## Как сбросить данные
 
-Новые операции хранятся в памяти процесса. Нажмите `Ctrl+C` в терминале сервера и снова выполните `python -m uvicorn main:app`. Сервер загрузит исходный список из [data/operations.json](data/operations.json). После установки зависимостей и API, и Swagger UI работают без интернета.
+Новые операции хранятся в памяти процесса. Нажмите `Ctrl+C` в терминале сервера и снова выполните `python -m uvicorn main:app`. Сервер загрузит исходный список из [data/operations.json](data/operations.json).
 
 ## Тесты стенда
 

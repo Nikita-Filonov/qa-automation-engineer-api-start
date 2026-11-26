@@ -3,7 +3,6 @@ from contextlib import asynccontextmanager
 from typing import Literal
 
 from fastapi import FastAPI
-from fastapi_offline import FastAPIOffline
 from pydantic import BaseModel
 
 from apps.operations.api import operations_router
@@ -21,11 +20,10 @@ async def lifespan(_: FastAPI) -> AsyncIterator[None]:
     yield
 
 
-app = FastAPIOffline(
+app = FastAPI(
     title="QA Automation Engineer API Start",
     lifespan=lifespan,
     redoc_url=None,
-    swagger_ui_parameters={"validatorUrl": None},
 )
 
 app.include_router(operations_router, prefix="/api/v1")
