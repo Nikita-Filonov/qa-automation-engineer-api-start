@@ -1,10 +1,12 @@
 # QA Automation Engineer API Start
 
-Локальный REST API для курса [«Автоматизация тестирования API с Python. Первый шаг»](https://stepik.org/course/290017). На стенде можно получить список банковских операций и создать свою операцию через HTTPX, Swagger или автотест.
+Локальный REST API для курса [«Автоматизация тестирования API с Python. Первый шаг»](https://stepik.org/course/290017).
+На стенде можно получить список банковских операций и создать свою операцию через HTTPX, Swagger или автотест.
 
 ## Быстрый старт
 
-Понадобится Python 3.12. Скачайте проект через **Code → Download ZIP** и распакуйте архив или клонируйте репозиторий с помощью Git.
+Понадобится Python 3.12. Скачайте проект через **Code → Download ZIP** и распакуйте архив или клонируйте репозиторий с
+помощью Git.
 
 ```shell
 git clone https://github.com/Nikita-Filonov/qa-automation-engineer-api-start.git
@@ -36,15 +38,17 @@ python -m pip install -r requirements.txt
 python -m uvicorn main:app
 ```
 
-Оставьте терминал открытым и перейдите к [списку операций](http://localhost:8000/api/v1/operations). При первом запуске вы увидите JSON-массив из 187 вымышленных операций керамической мастерской. Чтобы создать операцию из браузера, откройте [Swagger UI](http://localhost:8000/docs), выберите `POST /api/v1/operations` и нажмите **Try it out**.
+Оставьте терминал открытым и перейдите к [списку операций](http://localhost:8000/api/v1/operations). При первом запуске
+вы увидите JSON-массив из 187 вымышленных операций керамической мастерской. Чтобы создать операцию из браузера,
+откройте [Swagger UI](http://localhost:8000/docs), выберите `POST /api/v1/operations` и нажмите **Try it out**.
 
 ## Запросы
 
-| Метод | Путь | Результат |
-| --- | --- | --- |
-| GET | `/api/v1/operations` | `200 OK` и список операций |
-| POST | `/api/v1/operations` | `201 Created` и созданная операция с числовым `id` |
-| GET | `/health` | `200 OK` и `{"status":"ok"}` |
+| Метод | Путь                 | Результат                                          |
+|-------|----------------------|----------------------------------------------------|
+| GET   | `/api/v1/operations` | `200 OK` и список операций                         |
+| POST  | `/api/v1/operations` | `201 Created` и созданная операция с числовым `id` |
+| GET   | `/health`            | `200 OK` и `{"status":"ok"}`                       |
 
 Пример тела запроса для создания операции в Swagger UI:
 
@@ -62,7 +66,8 @@ python -m uvicorn main:app
 
 ## Как сбросить данные
 
-Новые операции хранятся в памяти процесса. Нажмите `Ctrl+C` в терминале сервера и снова выполните `python -m uvicorn main:app`. Сервер загрузит исходный список из [data/operations.json](data/operations.json).
+Новые операции хранятся в памяти процесса. Нажмите `Ctrl+C` в терминале сервера и снова выполните
+`python -m uvicorn main:app`. Сервер загрузит исходный список из [data/operations.json](data/operations.json).
 
 ## Тесты стенда
 
