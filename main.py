@@ -6,37 +6,31 @@ from fastapi import FastAPI
 from fastapi_offline import FastAPIOffline
 from pydantic import BaseModel
 
-from apps.operations.api import create_operations_router
-from apps.operations.repository import OperationsRepository
-from config import Settings
+from apps.operations.api import operations_router
+from apps.operations.repository import operations_repository
+from config import settings
 
 
 class HealthResponse(BaseModel):
     status: Literal["ok"] = "ok"
 
 
-def create_app() -> FastAPI:
-    settings = Settings()
-    repository = OperationsRepository()
-
-    @asynccontextmanager
-    async def lifespan(_: FastAPI) -> AsyncIterator[None]:
-        repository.load(settings.operations_file)
-        yield
-
-    app = FastAPIOffline(
-        title="QA Automation Engineer API Start",
-        lifespan=lifespan,
-        redoc_url=None,
-        swagger_ui_parameters={"validatorUrl": None},
-    )
-    app.include_router(create_operations_router(repository))
-
-    @app.get("/health", tags=["Health"])
-    def health_view() -> HealthResponse:
-        return HealthResponse()
-
-    return app
+@asynccontextmanager
+async def lifespan(_: FastAPI) -> AsyncIterator[None]:
+    operations_repository.load(settings.operations_file)
+    yield
 
 
-app = create_app()
+app = FastAPIOffline(
+    title="QA Automation Engineer API Start",
+    lifespan=lifespan,
+    redoc_url=None,
+    swagger_ui_parameters={"validatorUrl": None},
+)
+
+app.include_router(operations_router, prefix="/api/v1")
+
+
+@app.get("/health", tags=["Health"])
+def health_view() -> HealthResponse:
+    return HealthResponse()

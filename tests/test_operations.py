@@ -1,11 +1,12 @@
 import json
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
+from multiprocessing import get_context
 
 import pytest
 from fastapi.testclient import TestClient
 
-from config import Settings
-from main import create_app
+from config import settings
+from main import app
 
 OPERATIONS = "/api/v1/operations"
 
@@ -16,7 +17,7 @@ def test_get_operations(client: TestClient) -> None:
 
     assert response.status_code == 200
     assert isinstance(operations, list) and operations
-    assert operations == json.loads(Settings().operations_file.read_bytes())
+    assert operations == json.loads(settings.operations_file.read_bytes())
     assert len({operation["id"] for operation in operations}) == len(operations)
     for operation in operations:
         assert set(operation) == {
@@ -91,19 +92,25 @@ def test_invalid_operation(
     assert client.get(OPERATIONS).json() == initial
 
 
-def test_instances_are_isolated(
+def read_operations_in_new_process() -> list[dict[str, object]]:
+    with TestClient(app) as client:
+        return client.get(OPERATIONS).json()
+
+
+def test_server_processes_are_isolated(
     client: TestClient, operation_data: dict[str, object]
 ) -> None:
-    with TestClient(create_app()) as second_client:
-        initial = second_client.get(OPERATIONS).json()
-        assert client.post(OPERATIONS, json=operation_data).status_code == 201
-        assert second_client.get(OPERATIONS).json() == initial
+    initial = client.get(OPERATIONS).json()
+    response = client.post(OPERATIONS, json=operation_data)
+    assert response.status_code == 201
+    with ProcessPoolExecutor(max_workers=1, mp_context=get_context("spawn")) as pool:
+        assert pool.submit(read_operations_in_new_process).result() == initial
+    assert client.get(OPERATIONS).json() == [*initial, response.json()]
 
 
 def test_restart_restores_seed(operation_data: dict[str, object]) -> None:
-    data_file = Settings().operations_file
+    data_file = settings.operations_file
     seed = data_file.read_bytes()
-    app = create_app()
     with TestClient(app) as client:
         assert client.post(OPERATIONS, json=operation_data).status_code == 201
 

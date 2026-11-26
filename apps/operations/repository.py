@@ -29,3 +29,6 @@ class OperationsRepository:
             self._operations.append(operation)
             self._next_id += 1
             return operation
+
+
+operations_repository = OperationsRepository()
